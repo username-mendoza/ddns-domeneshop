@@ -1,0 +1,11 @@
+[Unit]
+Description=Run Domeneshop DDNS update every 15 minutes
+Requires=ddns-domeneshop.service
+
+[Timer]
+OnBootSec=30
+OnUnitActiveSec=15min
+AccuracySec=30
+
+[Install]
+WantedBy=timers.target

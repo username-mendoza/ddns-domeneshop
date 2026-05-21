@@ -1,0 +1,10 @@
+[Unit]
+Description=Dynamic DNS updater for Domeneshop
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/python3 /opt/ddns-domeneshop/ddns.py
+StandardOutput=journal
+StandardError=journal
